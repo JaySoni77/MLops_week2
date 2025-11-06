@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://mlops-course-caramel-element-473616-v5-unique/dvcstore
