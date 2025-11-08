@@ -1,0 +1,8 @@
+2025-11-08 11:25:34,058 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-11-08 11:25:34,063 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'get_value']
+2025-11-08 11:25:34,065 DEBUG    root            Running [gcloud.config.get-value] with arguments: [SECTION/PROPERTY: "dataproc/region"]
+2025-11-08 11:25:34,066 DEBUG    root            Chosen display Format:value(.)
+2025-11-08 11:25:34,066 INFO     root            Display format: "value(.)"
+2025-11-08 11:25:34,066 INFO     ___FILE_ONLY___ us-central1
+
+2025-11-08 11:25:34,099 DEBUG    root            SDK update checks are disabled.

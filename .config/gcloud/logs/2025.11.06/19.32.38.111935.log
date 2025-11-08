@@ -1,0 +1,34 @@
+2025-11-06 19:32:38,115 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-11-06 19:32:38,120 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'config_helper']
+2025-11-06 19:32:38,124 DEBUG    root            Running [gcloud.config.config-helper] with arguments: [--format: "json", --min-expiry: "1800"]
+2025-11-06 19:32:38,153 DEBUG    root            Chosen display Format:default json
+2025-11-06 19:32:38,154 INFO     root            Display format: "default json"
+2025-11-06 19:32:38,225 INFO     ___FILE_ONLY___ {
+  "configuration": {
+    "active_configuration": "default",
+    "properties": {
+      "compute": {
+        "region": "us-central1"
+      },
+      "core": {
+        "account": "1066832379059-compute@developer.gserviceaccount.com",
+        "disable_usage_reporting": "True",
+        "project": "caramel-element-473616-v5"
+      },
+      "dataproc": {
+        "region": "us-central1"
+      }
+    }
+  },
+  "credential": {
+    "access_token": "ya29.c.c0ASRK0GacSDZvdiL31gPmXUVZtuu7sI7ZIjyWcLTsaqK-gdx7AeiYRPX2EpZP0s5DA1Vwm2dyYZTooEOH-ieQ4tAOay_ZobOns-BrVAufA-8iJUm16zz4qJSMo8MS12F6HJxc03Dvlmvd2tIqYEMDJkyqKp9wEOr5NQ4zThYyAXXC_829zAcnjAUaTJFlz4pCfrUnZ49Wi0sjYsDPK56AF4CTkus6IBuk3Dbyh72Sb7UCPjgvgZXShgOyktcBfyaoDOors8C_0zG8I_v_d8SCPzjzY_ttmQGca-Fxq0KRlZiSLPVJDgwGK81SjMTojnExNSywRgeIRMOUg8rpvBD0CmuUwqSovJtF8N2YTROPsyMB3FE4O5FBu509lo0kuTgAqT2vjoFKqvtFblik3pv4H413DFFZIahb9WFIczz2XFis0mhdWn9rRtn8g216Wu_Fkj7MmJeXZVse4m7j0S4y5wvtRzUzmXwpoII8M2wBnOJ8JZJwSFsnYz-eM3pYib3zvjs536Yy_IbSsQkgVyiIm4Z1FXujOiydIiv4ZQkQk9tJrJMr-p5MvxsVm5tFdZW4dbF_008cWaXUsQFW3Y9aVRfS0eMub9cg2xrp9i2Rgea1Iw6f-MYOJ4WRc4r70ibnIr2psvVta6W9My60uvhb3aI2cIuvk4O15xWRgqWkwx0XU-J_8coQtSU1MvJObRxitOI-tc7X7vuBuXoB7MWuZQVIxWlS9oXdg60W0fB0ogFZg9cV9mOWhgiRo-RkdV7jvMU2xFt514c91zI_finc7-sh-3uQdsVSsIB0fxwoZR7_5VmbpcgRyS4xoVgzc7swvFt5XmYytlps9lt5gJoV0Qhb-_znO7qt-xyRarcq7x_tdyWx2h4v0I9FstajcOlbt9i2z_VouIz2vjORmiFJ0I08jVg5yp0ndhYnyzf2mft2hsjunVzzZcWYubaoF4e7gOW1X7i3WlpRZvpsV2_nF9bp1pM-c-Oop1fweaQctj9kkqSWp2tidfM",
+    "id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImI1ZTQ0MGFlOTQxZTk5ODFlZTJmYTEzNzZkNDJjNDZkNzMxZGVlM2YiLCJ0eXAiOiJKV1QifQ.eyJhdWQiOiIzMjU1NTk0MDU1OS5hcHBzLmdvb2dsZXVzZXJjb250ZW50LmNvbSIsImF6cCI6IjEwMDMxMTI1NDI3MzA2MDcwOTQwNSIsImV4cCI6MTc2MjQ2MDkyNSwiaWF0IjoxNzYyNDU3MzI1LCJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJzdWIiOiIxMDAzMTEyNTQyNzMwNjA3MDk0MDUifQ.l313MgK_w9T7ZDO0T2HlxCRvQRJfY8LQkA1sLmu7N4N38AjK0WcPQXQb0MQHLE12ulJ4awut71gqRHqzjmb5q6wdu74VQ-8bRn8VwoT5RRdOrIaSRaV_8Mba_161mRrXpRZeY5aSP9w3jr19FHXY3huoOWSVLRWoKOCGtwYoTmhKfWjhp9grSKyE93bcXhFO02y9EBipTD8gJH_X_w0pkdte5M4lEFPTLH27euOahKYiw0uIY2qZPUs28OcVlNpO1PlBQhwrRQx1rXA4KRTqHPVH6JXYloamfoFrMPn2ekxk6ecx4Ci5j3wSE8RIF67_Vg3-on3STiKkRQE87YIReA",
+    "token_expiry": "2025-11-06T20:28:45Z"
+  },
+  "sentinels": {
+    "config_sentinel": "/home/jupyter/.config/gcloud/config_sentinel"
+  }
+}
+2025-11-06 19:32:38,225 INFO     ___FILE_ONLY___ 
+
+2025-11-06 19:32:38,240 DEBUG    root            SDK update checks are disabled.

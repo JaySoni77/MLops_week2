@@ -1,0 +1,8 @@
+2025-11-06 19:28:44,716 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-11-06 19:28:44,731 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'get_value']
+2025-11-06 19:28:44,733 DEBUG    root            Running [gcloud.config.get-value] with arguments: [SECTION/PROPERTY: "project"]
+2025-11-06 19:28:44,739 DEBUG    root            Chosen display Format:value(.)
+2025-11-06 19:28:44,740 INFO     root            Display format: "value(.)"
+2025-11-06 19:28:44,740 INFO     ___FILE_ONLY___ caramel-element-473616-v5
+
+2025-11-06 19:28:44,821 DEBUG    root            SDK update checks are disabled.

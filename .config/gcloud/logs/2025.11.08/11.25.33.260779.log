@@ -1,0 +1,8 @@
+2025-11-08 11:25:33,262 DEBUG    root            Loaded Command Group: ['gcloud', 'config']
+2025-11-08 11:25:33,267 DEBUG    root            Loaded Command Group: ['gcloud', 'config', 'get_value']
+2025-11-08 11:25:33,269 DEBUG    root            Running [gcloud.config.get-value] with arguments: [SECTION/PROPERTY: "compute/region"]
+2025-11-08 11:25:33,270 DEBUG    root            Chosen display Format:value(.)
+2025-11-08 11:25:33,270 INFO     root            Display format: "value(.)"
+2025-11-08 11:25:33,270 INFO     ___FILE_ONLY___ us-central1
+
+2025-11-08 11:25:33,304 DEBUG    root            SDK update checks are disabled.

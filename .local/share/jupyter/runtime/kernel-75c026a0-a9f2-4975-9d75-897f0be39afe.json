@@ -1,0 +1,12 @@
+{
+  "shell_port": 59275,
+  "iopub_port": 48493,
+  "stdin_port": 35443,
+  "control_port": 57351,
+  "hb_port": 43297,
+  "ip": "127.0.0.1",
+  "key": "9b76e667-3f1777f3e4777bc7f4071c43",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "conda-base-py"
+}

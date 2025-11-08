@@ -1,0 +1,20 @@
+2025-11-08 11:27:05,798 DEBUG    root            Loaded Command Group: ['gcloud', 'services']
+2025-11-08 11:27:05,818 DEBUG    root            Loaded Command Group: ['gcloud', 'services', 'list']
+2025-11-08 11:27:05,823 DEBUG    root            Running [gcloud.services.list] with arguments: [--enabled: "True", --filter: "NAME=dataproc.googleapis.com", --project: "caramel-element-473616-v5"]
+2025-11-08 11:27:05,910 DEBUG    root            Chosen display Format:
+          table(
+            config.name:label=NAME:sort=1,
+            config.title
+          )
+        
+2025-11-08 11:27:05,912 INFO     root            Display format: "
+          table(
+            config.name:label=NAME:sort=1,
+            config.title
+          )
+        "
+2025-11-08 11:27:05,918 DEBUG    urllib3.connectionpool Starting new HTTPS connection (1): serviceusage.googleapis.com:443
+2025-11-08 11:27:06,154 DEBUG    urllib3.connectionpool https://serviceusage.googleapis.com:443 "GET /v1/projects/caramel-element-473616-v5/services?alt=json&filter=state%3AENABLED&pageSize=200 HTTP/11" 200 None
+2025-11-08 11:27:06,424 INFO     ___FILE_ONLY___ Listed 0 items.
+
+2025-11-08 11:27:06,439 DEBUG    root            SDK update checks are disabled.
